@@ -1,0 +1,15 @@
+TEST TASK:
+
+First you need to create a spring context and then you need to create any three "bean-classes" thereafter:
+1. You need to create the bean via constructor in which you have to implement the create class
+2. Creat through class likewise: bean id="electricityStation" factory-bean="stationFactory" factory-method="createElectricityStation"/
+3. Initialize via static method
+
+In the end, you should get such a response in the console:
+
+Station Factory created!
+Electricity Station created! 
+Waterpump Station created via static factory method!
+com.jetbulb.spring.overview.ElectricityStation@40e6dfe1
+=============
+com.jetbulb.spring.overview.WaterpumpStation@1b083826
